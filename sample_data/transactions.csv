@@ -1,0 +1,644 @@
+plaid_transaction_id,account_plaid_id,date,amount,name,merchant_name,category_primary,is_income,is_transfer,pending
+demo-txn-0001,demo-chk-001,2025-12-01,2600.0,Employer Payroll,Employer Payroll,Income,True,False,False
+demo-txn-0002,demo-chk-001,2025-12-01,1685.0,Example Mortgage,Example Mortgage,Loan Payment,False,False,False
+demo-txn-0003,demo-cc-001,2025-12-03,15.49,Netflix,Netflix,Subscriptions,False,False,False
+demo-txn-0004,demo-chk-001,2025-12-03,50.17,BP Gas,BP Gas,Transport,False,False,False
+demo-txn-0005,demo-chk-001,2025-12-03,63.78,Steam,Steam,Entertainment,False,False,False
+demo-txn-0006,demo-cc-001,2025-12-04,41.28,Aldi,Aldi,Groceries,False,False,False
+demo-txn-0007,demo-cc-001,2025-12-04,35.61,Amazon,Amazon,Shopping,False,False,False
+demo-txn-0008,demo-chk-001,2025-12-05,70.0,AT&T Internet,AT&T Internet,Internet,False,False,False
+demo-txn-0009,demo-cc-001,2025-12-05,37.58,Uber,Uber,Transport,False,False,False
+demo-txn-0010,demo-cc-003,2025-12-05,71.76,Steam,Steam,Entertainment,False,False,False
+demo-txn-0011,demo-cc-002,2025-12-06,17.68,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0012,demo-chk-001,2025-12-08,342.0,Demo Auto Loan,Demo Auto Loan,Loan Payment,False,False,False
+demo-txn-0013,demo-cc-002,2025-12-08,34.55,Trader Joe's,Trader Joe's,Groceries,False,False,False
+demo-txn-0014,demo-cc-003,2025-12-08,49.99,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0015,demo-chk-001,2025-12-08,48.06,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0016,demo-cc-001,2025-12-08,67.56,AMC Theaters,AMC Theaters,Entertainment,False,False,False
+demo-txn-0017,demo-cc-001,2025-12-09,123.89,Aldi,Aldi,Groceries,False,False,False
+demo-txn-0018,demo-cc-001,2025-12-09,53.57,Local Bistro,Local Bistro,Dining,False,False,False
+demo-txn-0019,demo-chk-001,2025-12-10,61.29,City Water,City Water,Water,False,False,False
+demo-txn-0020,demo-chk-001,2025-12-10,38.54,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0021,demo-cc-001,2025-12-12,11.99,Spotify,Spotify,Subscriptions,False,False,False
+demo-txn-0022,demo-cc-001,2025-12-12,55.9,Metro Transit,Metro Transit,Transport,False,False,False
+demo-txn-0023,demo-cc-002,2025-12-13,74.04,Best Buy,Best Buy,Shopping,False,False,False
+demo-txn-0024,demo-chk-001,2025-12-15,2600.0,Employer Payroll,Employer Payroll,Income,True,False,False
+demo-txn-0025,demo-cc-002,2025-12-15,109.71,Kroger,Kroger,Groceries,False,False,False
+demo-txn-0026,demo-cc-002,2025-12-15,57.47,Local Bistro,Local Bistro,Dining,False,False,False
+demo-txn-0027,demo-chk-001,2025-12-16,168.0,State Farm Insurance,State Farm Insurance,Insurance,False,False,False
+demo-txn-0028,demo-cc-002,2025-12-17,23.92,CVS Pharmacy,CVS Pharmacy,Healthcare,False,False,False
+demo-txn-0029,demo-chk-001,2025-12-18,100.45,ComEd Electric,ComEd Electric,Electric,False,False,False
+demo-txn-0030,demo-cc-001,2025-12-18,120.54,Kroger,Kroger,Groceries,False,False,False
+demo-txn-0031,demo-chk-001,2025-12-18,17.42,Amazon,Amazon,Shopping,False,False,False
+demo-txn-0032,demo-chk-001,2025-12-18,83.95,CVS Pharmacy,CVS Pharmacy,Healthcare,False,False,False
+demo-txn-0033,demo-cc-001,2025-12-19,10.55,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0034,demo-cc-001,2025-12-20,36.17,Costco,Costco,Groceries,False,False,False
+demo-txn-0035,demo-cc-001,2025-12-20,13.52,Walgreens,Walgreens,Healthcare,False,False,False
+demo-txn-0036,demo-cc-001,2025-12-21,19.99,Adobe,Adobe,Subscriptions,False,False,False
+demo-txn-0037,demo-cc-001,2025-12-21,44.19,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0038,demo-cc-001,2025-12-21,42.58,Shell Gas,Shell Gas,Transport,False,False,False
+demo-txn-0039,demo-chk-001,2025-12-22,109.11,Best Buy,Best Buy,Shopping,False,False,False
+demo-txn-0040,demo-cc-003,2025-12-23,84.31,Trader Joe's,Trader Joe's,Groceries,False,False,False
+demo-txn-0041,demo-chk-001,2025-12-23,40.05,Local Bistro,Local Bistro,Dining,False,False,False
+demo-txn-0042,demo-chk-001,2025-12-24,61.47,National Gas Co,National Gas Co,Electric,False,False,False
+demo-txn-0043,demo-cc-002,2025-12-24,51.71,Metro Transit,Metro Transit,Transport,False,False,False
+demo-txn-0044,demo-chk-001,2025-12-25,99.02,Aldi,Aldi,Groceries,False,False,False
+demo-txn-0045,demo-cc-001,2025-12-25,11.07,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0046,demo-cc-001,2025-12-25,129.17,Best Buy,Best Buy,Shopping,False,False,False
+demo-txn-0047,demo-cc-001,2025-12-28,21.18,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0048,demo-cc-003,2025-12-29,17.84,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0049,demo-chk-001,2025-12-29,33.27,Uber,Uber,Transport,False,False,False
+demo-txn-0050,demo-cc-003,2025-12-31,105.24,Etsy,Etsy,Shopping,False,False,False
+demo-txn-0051,demo-chk-001,2026-01-01,2600.0,Employer Payroll,Employer Payroll,Income,True,False,False
+demo-txn-0052,demo-chk-001,2026-01-01,1685.0,Example Mortgage,Example Mortgage,Loan Payment,False,False,False
+demo-txn-0053,demo-cc-002,2026-01-01,89.88,CVS Pharmacy,CVS Pharmacy,Healthcare,False,False,False
+demo-txn-0054,demo-cc-003,2026-01-02,34.57,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0055,demo-cc-002,2026-01-02,67.98,Etsy,Etsy,Shopping,False,False,False
+demo-txn-0056,demo-cc-001,2026-01-03,15.49,Netflix,Netflix,Subscriptions,False,False,False
+demo-txn-0057,demo-cc-001,2026-01-03,88.48,Trader Joe's,Trader Joe's,Groceries,False,False,False
+demo-txn-0058,demo-cc-002,2026-01-03,58.73,Costco,Costco,Groceries,False,False,False
+demo-txn-0059,demo-chk-001,2026-01-03,50.28,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0060,demo-chk-001,2026-01-05,70.0,AT&T Internet,AT&T Internet,Internet,False,False,False
+demo-txn-0061,demo-cc-003,2026-01-05,53.2,Best Buy,Best Buy,Shopping,False,False,False
+demo-txn-0062,demo-cc-001,2026-01-06,19.74,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0063,demo-cc-002,2026-01-07,101.44,Whole Foods,Whole Foods,Groceries,False,False,False
+demo-txn-0064,demo-cc-001,2026-01-07,95.26,Aldi,Aldi,Groceries,False,False,False
+demo-txn-0065,demo-cc-001,2026-01-07,29.88,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0066,demo-chk-001,2026-01-08,342.0,Demo Auto Loan,Demo Auto Loan,Loan Payment,False,False,False
+demo-txn-0067,demo-cc-001,2026-01-08,35.02,Aldi,Aldi,Groceries,False,False,False
+demo-txn-0068,demo-chk-001,2026-01-09,47.04,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0069,demo-chk-001,2026-01-10,58.55,City Water,City Water,Water,False,False,False
+demo-txn-0070,demo-cc-001,2026-01-12,11.99,Spotify,Spotify,Subscriptions,False,False,False
+demo-txn-0071,demo-cc-002,2026-01-14,114.93,Kroger,Kroger,Groceries,False,False,False
+demo-txn-0072,demo-cc-002,2026-01-14,17.9,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0073,demo-cc-003,2026-01-14,44.26,Local Bistro,Local Bistro,Dining,False,False,False
+demo-txn-0074,demo-chk-001,2026-01-15,2600.0,Employer Payroll,Employer Payroll,Income,True,False,False
+demo-txn-0075,demo-chk-001,2026-01-15,50.65,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0076,demo-chk-001,2026-01-16,168.0,State Farm Insurance,State Farm Insurance,Insurance,False,False,False
+demo-txn-0077,demo-chk-001,2026-01-17,36.31,Shell Gas,Shell Gas,Transport,False,False,False
+demo-txn-0078,demo-chk-001,2026-01-18,110.0,ComEd Electric,ComEd Electric,Electric,False,False,False
+demo-txn-0079,demo-cc-001,2026-01-18,30.18,Ticketmaster,Ticketmaster,Entertainment,False,False,False
+demo-txn-0080,demo-cc-001,2026-01-19,38.82,Kroger,Kroger,Groceries,False,False,False
+demo-txn-0081,demo-cc-002,2026-01-19,107.32,Costco,Costco,Groceries,False,False,False
+demo-txn-0082,demo-cc-002,2026-01-19,131.9,Target,Target,Shopping,False,False,False
+demo-txn-0083,demo-cc-001,2026-01-20,50.2,Metro Transit,Metro Transit,Transport,False,False,False
+demo-txn-0084,demo-cc-001,2026-01-21,19.99,Adobe,Adobe,Subscriptions,False,False,False
+demo-txn-0085,demo-chk-001,2026-01-21,12.02,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0086,demo-cc-003,2026-01-22,14.89,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0087,demo-cc-003,2026-01-22,45.6,Walmart,Walmart,Shopping,False,False,False
+demo-txn-0088,demo-chk-001,2026-01-24,77.99,National Gas Co,National Gas Co,Electric,False,False,False
+demo-txn-0089,demo-cc-001,2026-01-24,50.95,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0090,demo-cc-001,2026-01-24,16.11,Metro Transit,Metro Transit,Transport,False,False,False
+demo-txn-0091,demo-cc-002,2026-01-29,43.62,Trader Joe's,Trader Joe's,Groceries,False,False,False
+demo-txn-0092,demo-cc-001,2026-01-29,26.33,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0093,demo-cc-001,2026-01-29,28.9,Ticketmaster,Ticketmaster,Entertainment,False,False,False
+demo-txn-0094,demo-cc-001,2026-01-31,44.9,Shell Gas,Shell Gas,Transport,False,False,False
+demo-txn-0095,demo-cc-002,2026-01-31,49.76,Shell Gas,Shell Gas,Transport,False,False,False
+demo-txn-0096,demo-chk-001,2026-01-31,46.53,Etsy,Etsy,Shopping,False,False,False
+demo-txn-0097,demo-chk-001,2026-02-01,2600.0,Employer Payroll,Employer Payroll,Income,True,False,False
+demo-txn-0098,demo-chk-001,2026-02-01,1685.0,Example Mortgage,Example Mortgage,Loan Payment,False,False,False
+demo-txn-0099,demo-cc-001,2026-02-01,44.56,Aldi,Aldi,Groceries,False,False,False
+demo-txn-0100,demo-cc-001,2026-02-01,54.76,BP Gas,BP Gas,Transport,False,False,False
+demo-txn-0101,demo-chk-001,2026-02-02,36.71,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0102,demo-cc-001,2026-02-03,15.49,Netflix,Netflix,Subscriptions,False,False,False
+demo-txn-0103,demo-cc-002,2026-02-03,111.62,Kroger,Kroger,Groceries,False,False,False
+demo-txn-0104,demo-chk-001,2026-02-03,59.82,Ticketmaster,Ticketmaster,Entertainment,False,False,False
+demo-txn-0105,demo-chk-001,2026-02-05,70.0,AT&T Internet,AT&T Internet,Internet,False,False,False
+demo-txn-0106,demo-cc-001,2026-02-05,90.06,Aldi,Aldi,Groceries,False,False,False
+demo-txn-0107,demo-chk-001,2026-02-06,84.96,Costco,Costco,Groceries,False,False,False
+demo-txn-0108,demo-cc-003,2026-02-07,113.88,Whole Foods,Whole Foods,Groceries,False,False,False
+demo-txn-0109,demo-cc-001,2026-02-07,103.89,Amazon,Amazon,Shopping,False,False,False
+demo-txn-0110,demo-cc-002,2026-02-07,62.42,Steam,Steam,Entertainment,False,False,False
+demo-txn-0111,demo-chk-001,2026-02-08,342.0,Demo Auto Loan,Demo Auto Loan,Loan Payment,False,False,False
+demo-txn-0112,demo-cc-001,2026-02-08,16.85,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0113,demo-chk-001,2026-02-08,22.99,AMC Theaters,AMC Theaters,Entertainment,False,False,False
+demo-txn-0114,demo-cc-001,2026-02-09,42.28,Whole Foods,Whole Foods,Groceries,False,False,False
+demo-txn-0115,demo-cc-001,2026-02-09,42.77,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0116,demo-chk-001,2026-02-10,64.78,City Water,City Water,Water,False,False,False
+demo-txn-0117,demo-cc-001,2026-02-10,45.53,Dr. Smith Office,Dr. Smith Office,Healthcare,False,False,False
+demo-txn-0118,demo-cc-001,2026-02-12,11.99,Spotify,Spotify,Subscriptions,False,False,False
+demo-txn-0119,demo-cc-001,2026-02-12,19.73,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0120,demo-chk-001,2026-02-12,52.09,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0121,demo-cc-002,2026-02-12,133.66,Best Buy,Best Buy,Shopping,False,False,False
+demo-txn-0122,demo-cc-001,2026-02-14,22.72,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0123,demo-cc-001,2026-02-14,44.56,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0124,demo-cc-002,2026-02-14,35.48,Metro Transit,Metro Transit,Transport,False,False,False
+demo-txn-0125,demo-chk-001,2026-02-15,2600.0,Employer Payroll,Employer Payroll,Income,True,False,False
+demo-txn-0126,demo-chk-001,2026-02-16,168.0,State Farm Insurance,State Farm Insurance,Insurance,False,False,False
+demo-txn-0127,demo-cc-001,2026-02-16,119.18,Kroger,Kroger,Groceries,False,False,False
+demo-txn-0128,demo-chk-001,2026-02-17,82.77,Target,Target,Shopping,False,False,False
+demo-txn-0129,demo-cc-001,2026-02-17,66.64,Walmart,Walmart,Shopping,False,False,False
+demo-txn-0130,demo-chk-001,2026-02-18,131.47,ComEd Electric,ComEd Electric,Electric,False,False,False
+demo-txn-0131,demo-cc-001,2026-02-18,39.22,Trader Joe's,Trader Joe's,Groceries,False,False,False
+demo-txn-0132,demo-chk-001,2026-02-19,25.15,Shell Gas,Shell Gas,Transport,False,False,False
+demo-txn-0133,demo-cc-001,2026-02-19,54.74,CVS Pharmacy,CVS Pharmacy,Healthcare,False,False,False
+demo-txn-0134,demo-chk-001,2026-02-20,54.21,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0135,demo-cc-002,2026-02-20,44.6,Uber,Uber,Transport,False,False,False
+demo-txn-0136,demo-cc-001,2026-02-20,121.15,Best Buy,Best Buy,Shopping,False,False,False
+demo-txn-0137,demo-cc-003,2026-02-20,48.27,Walgreens,Walgreens,Healthcare,False,False,False
+demo-txn-0138,demo-cc-001,2026-02-21,19.99,Adobe,Adobe,Subscriptions,False,False,False
+demo-txn-0139,demo-cc-002,2026-02-21,42.54,Uber,Uber,Transport,False,False,False
+demo-txn-0140,demo-chk-001,2026-02-22,99.99,Target,Target,Shopping,False,False,False
+demo-txn-0141,demo-cc-001,2026-02-22,45.44,Ticketmaster,Ticketmaster,Entertainment,False,False,False
+demo-txn-0142,demo-cc-001,2026-02-23,31.78,Walmart,Walmart,Shopping,False,False,False
+demo-txn-0143,demo-chk-001,2026-02-24,78.35,National Gas Co,National Gas Co,Electric,False,False,False
+demo-txn-0144,demo-chk-001,2026-02-26,47.91,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0145,demo-chk-001,2026-02-27,24.83,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0146,demo-cc-001,2026-02-28,47.79,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0147,demo-cc-001,2026-02-28,31.01,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0148,demo-cc-001,2026-02-28,46.48,Uber,Uber,Transport,False,False,False
+demo-txn-0149,demo-chk-001,2026-03-01,2600.0,Employer Payroll,Employer Payroll,Income,True,False,False
+demo-txn-0150,demo-chk-001,2026-03-01,1685.0,Example Mortgage,Example Mortgage,Loan Payment,False,False,False
+demo-txn-0151,demo-chk-001,2026-03-01,22.23,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0152,demo-chk-001,2026-03-01,56.91,Walgreens,Walgreens,Healthcare,False,False,False
+demo-txn-0153,demo-cc-001,2026-03-03,15.49,Netflix,Netflix,Subscriptions,False,False,False
+demo-txn-0154,demo-cc-001,2026-03-03,18.79,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0155,demo-cc-003,2026-03-03,19.7,Metro Transit,Metro Transit,Transport,False,False,False
+demo-txn-0156,demo-chk-001,2026-03-05,70.0,AT&T Internet,AT&T Internet,Internet,False,False,False
+demo-txn-0157,demo-cc-001,2026-03-05,74.72,Amazon,Amazon,Shopping,False,False,False
+demo-txn-0158,demo-cc-001,2026-03-06,29.92,BP Gas,BP Gas,Transport,False,False,False
+demo-txn-0159,demo-chk-001,2026-03-08,342.0,Demo Auto Loan,Demo Auto Loan,Loan Payment,False,False,False
+demo-txn-0160,demo-chk-001,2026-03-09,48.94,Uber,Uber,Transport,False,False,False
+demo-txn-0161,demo-chk-001,2026-03-10,56.81,City Water,City Water,Water,False,False,False
+demo-txn-0162,demo-cc-001,2026-03-10,24.13,Local Bistro,Local Bistro,Dining,False,False,False
+demo-txn-0163,demo-cc-001,2026-03-12,11.99,Spotify,Spotify,Subscriptions,False,False,False
+demo-txn-0164,demo-cc-002,2026-03-12,54.35,AMC Theaters,AMC Theaters,Entertainment,False,False,False
+demo-txn-0165,demo-chk-001,2026-03-13,36.79,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0166,demo-cc-001,2026-03-13,41.64,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0167,demo-chk-001,2026-03-13,27.47,Dr. Smith Office,Dr. Smith Office,Healthcare,False,False,False
+demo-txn-0168,demo-chk-001,2026-03-15,2600.0,Employer Payroll,Employer Payroll,Income,True,False,False
+demo-txn-0169,demo-cc-001,2026-03-15,55.92,Kroger,Kroger,Groceries,False,False,False
+demo-txn-0170,demo-cc-001,2026-03-15,76.61,Whole Foods,Whole Foods,Groceries,False,False,False
+demo-txn-0171,demo-cc-001,2026-03-15,45.97,Metro Transit,Metro Transit,Transport,False,False,False
+demo-txn-0172,demo-chk-001,2026-03-16,168.0,State Farm Insurance,State Farm Insurance,Insurance,False,False,False
+demo-txn-0173,demo-cc-002,2026-03-16,58.36,Kroger,Kroger,Groceries,False,False,False
+demo-txn-0174,demo-cc-001,2026-03-16,29.23,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0175,demo-cc-003,2026-03-17,14.77,Barnes & Noble,Barnes & Noble,Entertainment,False,False,False
+demo-txn-0176,demo-chk-001,2026-03-18,126.34,ComEd Electric,ComEd Electric,Electric,False,False,False
+demo-txn-0177,demo-cc-002,2026-03-18,123.2,Costco,Costco,Groceries,False,False,False
+demo-txn-0178,demo-cc-002,2026-03-18,10.18,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0179,demo-cc-001,2026-03-18,30.55,Shell Gas,Shell Gas,Transport,False,False,False
+demo-txn-0180,demo-chk-001,2026-03-19,73.66,Best Buy,Best Buy,Shopping,False,False,False
+demo-txn-0181,demo-chk-001,2026-03-20,117.63,Costco,Costco,Groceries,False,False,False
+demo-txn-0182,demo-cc-001,2026-03-21,19.99,Adobe,Adobe,Subscriptions,False,False,False
+demo-txn-0183,demo-cc-001,2026-03-23,104.09,Kroger,Kroger,Groceries,False,False,False
+demo-txn-0184,demo-cc-001,2026-03-23,28.16,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0185,demo-chk-001,2026-03-23,30.94,Dr. Smith Office,Dr. Smith Office,Healthcare,False,False,False
+demo-txn-0186,demo-chk-001,2026-03-24,67.18,National Gas Co,National Gas Co,Electric,False,False,False
+demo-txn-0187,demo-chk-001,2026-03-24,75.21,Trader Joe's,Trader Joe's,Groceries,False,False,False
+demo-txn-0188,demo-chk-001,2026-03-24,47.79,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0189,demo-cc-001,2026-03-24,30.84,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0190,demo-cc-002,2026-03-25,48.89,Whole Foods,Whole Foods,Groceries,False,False,False
+demo-txn-0191,demo-cc-002,2026-03-25,91.13,Amazon,Amazon,Shopping,False,False,False
+demo-txn-0192,demo-chk-001,2026-03-25,135.63,Amazon,Amazon,Shopping,False,False,False
+demo-txn-0193,demo-chk-001,2026-03-27,74.81,Trader Joe's,Trader Joe's,Groceries,False,False,False
+demo-txn-0194,demo-cc-003,2026-03-27,105.52,Whole Foods,Whole Foods,Groceries,False,False,False
+demo-txn-0195,demo-cc-001,2026-03-27,14.81,Shell Gas,Shell Gas,Transport,False,False,False
+demo-txn-0196,demo-chk-001,2026-03-28,36.36,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0197,demo-chk-001,2026-03-28,49.62,Local Bistro,Local Bistro,Dining,False,False,False
+demo-txn-0198,demo-cc-003,2026-03-28,63.14,AMC Theaters,AMC Theaters,Entertainment,False,False,False
+demo-txn-0199,demo-cc-001,2026-03-31,41.31,Shell Gas,Shell Gas,Transport,False,False,False
+demo-txn-0200,demo-cc-001,2026-03-31,120.06,Etsy,Etsy,Shopping,False,False,False
+demo-txn-0201,demo-chk-001,2026-04-01,2600.0,Employer Payroll,Employer Payroll,Income,True,False,False
+demo-txn-0202,demo-chk-001,2026-04-01,1685.0,Example Mortgage,Example Mortgage,Loan Payment,False,False,False
+demo-txn-0203,demo-cc-002,2026-04-01,101.48,Walmart,Walmart,Shopping,False,False,False
+demo-txn-0204,demo-chk-001,2026-04-02,35.22,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0205,demo-cc-001,2026-04-02,50.19,Shell Gas,Shell Gas,Transport,False,False,False
+demo-txn-0206,demo-cc-001,2026-04-03,15.49,Netflix,Netflix,Subscriptions,False,False,False
+demo-txn-0207,demo-chk-001,2026-04-03,18.97,Metro Transit,Metro Transit,Transport,False,False,False
+demo-txn-0208,demo-chk-001,2026-04-04,55.49,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0209,demo-chk-001,2026-04-05,70.0,AT&T Internet,AT&T Internet,Internet,False,False,False
+demo-txn-0210,demo-cc-001,2026-04-05,37.64,Uber,Uber,Transport,False,False,False
+demo-txn-0211,demo-cc-001,2026-04-06,84.45,Target,Target,Shopping,False,False,False
+demo-txn-0212,demo-cc-001,2026-04-07,101.13,Costco,Costco,Groceries,False,False,False
+demo-txn-0213,demo-cc-001,2026-04-07,31.69,Local Bistro,Local Bistro,Dining,False,False,False
+demo-txn-0214,demo-chk-001,2026-04-08,342.0,Demo Auto Loan,Demo Auto Loan,Loan Payment,False,False,False
+demo-txn-0215,demo-cc-001,2026-04-09,55.57,Kroger,Kroger,Groceries,False,False,False
+demo-txn-0216,demo-chk-001,2026-04-09,55.41,Costco,Costco,Groceries,False,False,False
+demo-txn-0217,demo-cc-001,2026-04-09,43.79,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0218,demo-chk-001,2026-04-10,62.58,City Water,City Water,Water,False,False,False
+demo-txn-0219,demo-cc-001,2026-04-10,34.24,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0220,demo-cc-002,2026-04-10,32.5,BP Gas,BP Gas,Transport,False,False,False
+demo-txn-0221,demo-cc-001,2026-04-10,51.73,Best Buy,Best Buy,Shopping,False,False,False
+demo-txn-0222,demo-cc-001,2026-04-11,30.14,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0223,demo-cc-001,2026-04-12,11.99,Spotify,Spotify,Subscriptions,False,False,False
+demo-txn-0224,demo-chk-001,2026-04-12,64.67,Whole Foods,Whole Foods,Groceries,False,False,False
+demo-txn-0225,demo-cc-001,2026-04-14,29.54,CVS Pharmacy,CVS Pharmacy,Healthcare,False,False,False
+demo-txn-0226,demo-chk-001,2026-04-15,2600.0,Employer Payroll,Employer Payroll,Income,True,False,False
+demo-txn-0227,demo-chk-001,2026-04-15,40.93,Trader Joe's,Trader Joe's,Groceries,False,False,False
+demo-txn-0228,demo-chk-001,2026-04-15,26.49,Metro Transit,Metro Transit,Transport,False,False,False
+demo-txn-0229,demo-cc-001,2026-04-15,56.01,Barnes & Noble,Barnes & Noble,Entertainment,False,False,False
+demo-txn-0230,demo-chk-001,2026-04-16,168.0,State Farm Insurance,State Farm Insurance,Insurance,False,False,False
+demo-txn-0231,demo-chk-001,2026-04-16,49.46,Trader Joe's,Trader Joe's,Groceries,False,False,False
+demo-txn-0232,demo-cc-002,2026-04-16,24.53,Local Bistro,Local Bistro,Dining,False,False,False
+demo-txn-0233,demo-chk-001,2026-04-18,127.93,ComEd Electric,ComEd Electric,Electric,False,False,False
+demo-txn-0234,demo-chk-001,2026-04-18,98.3,Costco,Costco,Groceries,False,False,False
+demo-txn-0235,demo-cc-002,2026-04-19,68.38,Kroger,Kroger,Groceries,False,False,False
+demo-txn-0236,demo-cc-002,2026-04-19,91.59,Amazon,Amazon,Shopping,False,False,False
+demo-txn-0237,demo-cc-002,2026-04-20,39.97,Metro Transit,Metro Transit,Transport,False,False,False
+demo-txn-0238,demo-chk-001,2026-04-20,48.72,Ticketmaster,Ticketmaster,Entertainment,False,False,False
+demo-txn-0239,demo-cc-001,2026-04-21,19.99,Adobe,Adobe,Subscriptions,False,False,False
+demo-txn-0240,demo-chk-001,2026-04-21,32.03,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0241,demo-chk-001,2026-04-23,85.36,Whole Foods,Whole Foods,Groceries,False,False,False
+demo-txn-0242,demo-cc-001,2026-04-23,40.86,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0243,demo-chk-001,2026-04-23,24.83,Target,Target,Shopping,False,False,False
+demo-txn-0244,demo-chk-001,2026-04-24,67.87,National Gas Co,National Gas Co,Electric,False,False,False
+demo-txn-0245,demo-cc-002,2026-04-25,73.82,Whole Foods,Whole Foods,Groceries,False,False,False
+demo-txn-0246,demo-cc-002,2026-04-25,21.43,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0247,demo-cc-001,2026-04-25,42.17,Amazon,Amazon,Shopping,False,False,False
+demo-txn-0248,demo-chk-001,2026-04-26,58.0,CVS Pharmacy,CVS Pharmacy,Healthcare,False,False,False
+demo-txn-0249,demo-cc-001,2026-04-27,18.6,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0250,demo-cc-001,2026-04-27,34.65,Shell Gas,Shell Gas,Transport,False,False,False
+demo-txn-0251,demo-cc-001,2026-04-27,17.64,Ticketmaster,Ticketmaster,Entertainment,False,False,False
+demo-txn-0252,demo-chk-001,2026-05-01,2600.0,Employer Payroll,Employer Payroll,Income,True,False,False
+demo-txn-0253,demo-chk-001,2026-05-01,1685.0,Example Mortgage,Example Mortgage,Loan Payment,False,False,False
+demo-txn-0254,demo-cc-002,2026-05-02,62.19,Aldi,Aldi,Groceries,False,False,False
+demo-txn-0255,demo-cc-001,2026-05-03,15.49,Netflix,Netflix,Subscriptions,False,False,False
+demo-txn-0256,demo-chk-001,2026-05-04,70.8,Whole Foods,Whole Foods,Groceries,False,False,False
+demo-txn-0257,demo-cc-002,2026-05-04,72.66,Target,Target,Shopping,False,False,False
+demo-txn-0258,demo-chk-001,2026-05-05,70.0,AT&T Internet,AT&T Internet,Internet,False,False,False
+demo-txn-0259,demo-cc-001,2026-05-07,13.68,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0260,demo-chk-001,2026-05-08,342.0,Demo Auto Loan,Demo Auto Loan,Loan Payment,False,False,False
+demo-txn-0261,demo-chk-001,2026-05-08,53.56,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0262,demo-chk-001,2026-05-10,51.59,City Water,City Water,Water,False,False,False
+demo-txn-0263,demo-cc-003,2026-05-10,70.44,Whole Foods,Whole Foods,Groceries,False,False,False
+demo-txn-0264,demo-cc-002,2026-05-10,35.16,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0265,demo-cc-002,2026-05-11,36.82,Metro Transit,Metro Transit,Transport,False,False,False
+demo-txn-0266,demo-chk-001,2026-05-11,103.45,Walmart,Walmart,Shopping,False,False,False
+demo-txn-0267,demo-chk-001,2026-05-11,124.4,Walmart,Walmart,Shopping,False,False,False
+demo-txn-0268,demo-cc-001,2026-05-12,11.99,Spotify,Spotify,Subscriptions,False,False,False
+demo-txn-0269,demo-chk-001,2026-05-13,114.26,Target,Target,Shopping,False,False,False
+demo-txn-0270,demo-cc-001,2026-05-14,33.44,Local Bistro,Local Bistro,Dining,False,False,False
+demo-txn-0271,demo-chk-001,2026-05-14,56.99,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0272,demo-chk-001,2026-05-15,2600.0,Employer Payroll,Employer Payroll,Income,True,False,False
+demo-txn-0273,demo-chk-001,2026-05-15,31.72,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0274,demo-cc-002,2026-05-15,26.56,Local Bistro,Local Bistro,Dining,False,False,False
+demo-txn-0275,demo-chk-001,2026-05-16,168.0,State Farm Insurance,State Farm Insurance,Insurance,False,False,False
+demo-txn-0276,demo-cc-001,2026-05-16,64.0,Kroger,Kroger,Groceries,False,False,False
+demo-txn-0277,demo-chk-001,2026-05-16,31.65,Etsy,Etsy,Shopping,False,False,False
+demo-txn-0278,demo-cc-003,2026-05-17,119.94,Trader Joe's,Trader Joe's,Groceries,False,False,False
+demo-txn-0279,demo-chk-001,2026-05-18,107.4,ComEd Electric,ComEd Electric,Electric,False,False,False
+demo-txn-0280,demo-chk-001,2026-05-19,127.96,Aldi,Aldi,Groceries,False,False,False
+demo-txn-0281,demo-cc-001,2026-05-19,104.6,Costco,Costco,Groceries,False,False,False
+demo-txn-0282,demo-cc-002,2026-05-19,110.17,Kroger,Kroger,Groceries,False,False,False
+demo-txn-0283,demo-cc-002,2026-05-19,49.95,Metro Transit,Metro Transit,Transport,False,False,False
+demo-txn-0284,demo-cc-001,2026-05-21,19.99,Adobe,Adobe,Subscriptions,False,False,False
+demo-txn-0285,demo-cc-002,2026-05-21,19.2,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0286,demo-cc-001,2026-05-21,34.04,Barnes & Noble,Barnes & Noble,Entertainment,False,False,False
+demo-txn-0287,demo-chk-001,2026-05-24,86.31,National Gas Co,National Gas Co,Electric,False,False,False
+demo-txn-0288,demo-chk-001,2026-05-24,50.29,Uber,Uber,Transport,False,False,False
+demo-txn-0289,demo-cc-002,2026-05-25,29.54,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0290,demo-chk-001,2026-05-25,31.43,Uber,Uber,Transport,False,False,False
+demo-txn-0291,demo-chk-001,2026-05-26,38.41,Dr. Smith Office,Dr. Smith Office,Healthcare,False,False,False
+demo-txn-0292,demo-chk-001,2026-05-27,95.14,Whole Foods,Whole Foods,Groceries,False,False,False
+demo-txn-0293,demo-cc-001,2026-05-27,44.49,Metro Transit,Metro Transit,Transport,False,False,False
+demo-txn-0294,demo-cc-001,2026-05-28,71.52,Costco,Costco,Groceries,False,False,False
+demo-txn-0295,demo-cc-001,2026-05-28,36.62,Uber,Uber,Transport,False,False,False
+demo-txn-0296,demo-cc-003,2026-05-28,24.04,Walgreens,Walgreens,Healthcare,False,False,False
+demo-txn-0297,demo-cc-002,2026-05-28,51.67,Steam,Steam,Entertainment,False,False,False
+demo-txn-0298,demo-cc-003,2026-05-30,32.95,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0299,demo-cc-001,2026-05-30,21.92,BP Gas,BP Gas,Transport,False,False,False
+demo-txn-0300,demo-cc-001,2026-05-31,49.44,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0301,demo-cc-001,2026-05-31,57.84,Barnes & Noble,Barnes & Noble,Entertainment,False,False,False
+demo-txn-0302,demo-chk-001,2026-06-01,2600.0,Employer Payroll,Employer Payroll,Income,True,False,False
+demo-txn-0303,demo-chk-001,2026-06-01,1685.0,Example Mortgage,Example Mortgage,Loan Payment,False,False,False
+demo-txn-0304,demo-cc-001,2026-06-01,19.19,Uber,Uber,Transport,False,False,False
+demo-txn-0305,demo-cc-001,2026-06-02,37.39,Aldi,Aldi,Groceries,False,False,False
+demo-txn-0306,demo-cc-001,2026-06-03,15.49,Netflix,Netflix,Subscriptions,False,False,False
+demo-txn-0307,demo-cc-002,2026-06-03,68.72,Trader Joe's,Trader Joe's,Groceries,False,False,False
+demo-txn-0308,demo-cc-001,2026-06-03,54.59,Metro Transit,Metro Transit,Transport,False,False,False
+demo-txn-0309,demo-cc-001,2026-06-04,36.17,Local Bistro,Local Bistro,Dining,False,False,False
+demo-txn-0310,demo-cc-003,2026-06-04,74.46,Etsy,Etsy,Shopping,False,False,False
+demo-txn-0311,demo-cc-001,2026-06-04,126.02,Target,Target,Shopping,False,False,False
+demo-txn-0312,demo-chk-001,2026-06-05,70.0,AT&T Internet,AT&T Internet,Internet,False,False,False
+demo-txn-0313,demo-cc-001,2026-06-05,20.61,Walmart,Walmart,Shopping,False,False,False
+demo-txn-0314,demo-cc-001,2026-06-06,122.74,Whole Foods,Whole Foods,Groceries,False,False,False
+demo-txn-0315,demo-chk-001,2026-06-08,342.0,Demo Auto Loan,Demo Auto Loan,Loan Payment,False,False,False
+demo-txn-0316,demo-cc-003,2026-06-08,38.67,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0317,demo-cc-003,2026-06-08,94.79,Walmart,Walmart,Shopping,False,False,False
+demo-txn-0318,demo-cc-001,2026-06-09,51.12,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0319,demo-chk-001,2026-06-09,53.66,Uber,Uber,Transport,False,False,False
+demo-txn-0320,demo-cc-001,2026-06-09,36.6,Barnes & Noble,Barnes & Noble,Entertainment,False,False,False
+demo-txn-0321,demo-chk-001,2026-06-10,57.08,City Water,City Water,Water,False,False,False
+demo-txn-0322,demo-chk-001,2026-06-10,22.06,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0323,demo-chk-001,2026-06-10,8.7,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0324,demo-cc-001,2026-06-12,11.99,Spotify,Spotify,Subscriptions,False,False,False
+demo-txn-0325,demo-cc-002,2026-06-12,55.44,Costco,Costco,Groceries,False,False,False
+demo-txn-0326,demo-cc-001,2026-06-14,19.55,Uber,Uber,Transport,False,False,False
+demo-txn-0327,demo-chk-001,2026-06-15,2600.0,Employer Payroll,Employer Payroll,Income,True,False,False
+demo-txn-0328,demo-cc-002,2026-06-15,86.05,Dr. Smith Office,Dr. Smith Office,Healthcare,False,False,False
+demo-txn-0329,demo-chk-001,2026-06-15,66.18,AMC Theaters,AMC Theaters,Entertainment,False,False,False
+demo-txn-0330,demo-chk-001,2026-06-16,168.0,State Farm Insurance,State Farm Insurance,Insurance,False,False,False
+demo-txn-0331,demo-chk-001,2026-06-16,45.74,Costco,Costco,Groceries,False,False,False
+demo-txn-0332,demo-cc-002,2026-06-17,25.45,BP Gas,BP Gas,Transport,False,False,False
+demo-txn-0333,demo-chk-001,2026-06-18,133.83,ComEd Electric,ComEd Electric,Electric,False,False,False
+demo-txn-0334,demo-cc-002,2026-06-18,69.9,CVS Pharmacy,CVS Pharmacy,Healthcare,False,False,False
+demo-txn-0335,demo-cc-003,2026-06-19,49.29,Trader Joe's,Trader Joe's,Groceries,False,False,False
+demo-txn-0336,demo-cc-001,2026-06-21,19.99,Adobe,Adobe,Subscriptions,False,False,False
+demo-txn-0337,demo-cc-001,2026-06-21,56.51,Kroger,Kroger,Groceries,False,False,False
+demo-txn-0338,demo-chk-001,2026-06-21,42.21,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0339,demo-cc-001,2026-06-21,39.0,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0340,demo-cc-001,2026-06-21,43.85,Barnes & Noble,Barnes & Noble,Entertainment,False,False,False
+demo-txn-0341,demo-chk-001,2026-06-24,79.17,National Gas Co,National Gas Co,Electric,False,False,False
+demo-txn-0342,demo-cc-001,2026-06-24,53.39,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0343,demo-chk-001,2026-06-24,47.78,Metro Transit,Metro Transit,Transport,False,False,False
+demo-txn-0344,demo-cc-003,2026-06-24,88.49,Best Buy,Best Buy,Shopping,False,False,False
+demo-txn-0345,demo-chk-001,2026-06-25,37.96,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0346,demo-cc-001,2026-06-28,57.97,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0347,demo-chk-001,2026-06-28,29.36,Metro Transit,Metro Transit,Transport,False,False,False
+demo-txn-0348,demo-chk-001,2026-06-29,118.52,Whole Foods,Whole Foods,Groceries,False,False,False
+demo-txn-0349,demo-chk-001,2026-06-29,56.67,Etsy,Etsy,Shopping,False,False,False
+demo-txn-0350,demo-cc-002,2026-06-30,32.33,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0351,demo-cc-003,2026-06-30,96.51,Amazon,Amazon,Shopping,False,False,False
+demo-txn-0352,demo-chk-001,2026-07-01,2600.0,Employer Payroll,Employer Payroll,Income,True,False,False
+demo-txn-0353,demo-chk-001,2026-07-01,1685.0,Example Mortgage,Example Mortgage,Loan Payment,False,False,False
+demo-txn-0354,demo-cc-001,2026-07-01,22.74,Barnes & Noble,Barnes & Noble,Entertainment,False,False,False
+demo-txn-0355,demo-cc-003,2026-07-02,53.35,Local Bistro,Local Bistro,Dining,False,False,False
+demo-txn-0356,demo-cc-001,2026-07-03,15.49,Netflix,Netflix,Subscriptions,False,False,False
+demo-txn-0357,demo-chk-001,2026-07-03,17.92,Shell Gas,Shell Gas,Transport,False,False,False
+demo-txn-0358,demo-cc-001,2026-07-03,52.62,AMC Theaters,AMC Theaters,Entertainment,False,False,False
+demo-txn-0359,demo-chk-001,2026-07-03,27.12,Barnes & Noble,Barnes & Noble,Entertainment,False,False,False
+demo-txn-0360,demo-cc-002,2026-07-04,18.3,Local Bistro,Local Bistro,Dining,False,False,False
+demo-txn-0361,demo-chk-001,2026-07-05,70.0,AT&T Internet,AT&T Internet,Internet,False,False,False
+demo-txn-0362,demo-cc-001,2026-07-05,107.84,Trader Joe's,Trader Joe's,Groceries,False,False,False
+demo-txn-0363,demo-cc-001,2026-07-06,71.47,Walgreens,Walgreens,Healthcare,False,False,False
+demo-txn-0364,demo-cc-001,2026-07-07,105.46,Trader Joe's,Trader Joe's,Groceries,False,False,False
+demo-txn-0365,demo-cc-001,2026-07-07,75.79,Amazon,Amazon,Shopping,False,False,False
+demo-txn-0366,demo-chk-001,2026-07-08,342.0,Demo Auto Loan,Demo Auto Loan,Loan Payment,False,False,False
+demo-txn-0367,demo-chk-001,2026-07-09,45.89,Trader Joe's,Trader Joe's,Groceries,False,False,False
+demo-txn-0368,demo-chk-001,2026-07-10,51.88,City Water,City Water,Water,False,False,False
+demo-txn-0369,demo-cc-002,2026-07-10,56.17,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0370,demo-cc-001,2026-07-11,20.53,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0371,demo-cc-002,2026-07-11,10.35,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0372,demo-cc-002,2026-07-11,41.93,Uber,Uber,Transport,False,False,False
+demo-txn-0373,demo-cc-001,2026-07-12,11.99,Spotify,Spotify,Subscriptions,False,False,False
+demo-txn-0374,demo-chk-001,2026-07-12,61.58,Best Buy,Best Buy,Shopping,False,False,False
+demo-txn-0375,demo-chk-001,2026-07-13,34.06,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0376,demo-cc-002,2026-07-14,23.6,Uber,Uber,Transport,False,False,False
+demo-txn-0377,demo-cc-001,2026-07-14,98.5,Walmart,Walmart,Shopping,False,False,False
+demo-txn-0378,demo-chk-001,2026-07-15,2600.0,Employer Payroll,Employer Payroll,Income,True,False,False
+demo-txn-0379,demo-chk-001,2026-07-16,168.0,State Farm Insurance,State Farm Insurance,Insurance,False,False,False
+demo-txn-0380,demo-cc-002,2026-07-16,25.46,Local Bistro,Local Bistro,Dining,False,False,False
+demo-txn-0381,demo-chk-001,2026-07-16,28.74,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0382,demo-cc-003,2026-07-16,29.62,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0383,demo-cc-002,2026-07-17,12.06,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0384,demo-chk-001,2026-07-18,137.07,ComEd Electric,ComEd Electric,Electric,False,False,False
+demo-txn-0385,demo-cc-001,2026-07-18,48.75,Kroger,Kroger,Groceries,False,False,False
+demo-txn-0386,demo-cc-001,2026-07-19,115.49,Aldi,Aldi,Groceries,False,False,False
+demo-txn-0387,demo-cc-001,2026-07-19,69.21,Etsy,Etsy,Shopping,False,False,False
+demo-txn-0388,demo-cc-002,2026-07-20,34.97,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0389,demo-cc-001,2026-07-20,28.85,Etsy,Etsy,Shopping,False,False,False
+demo-txn-0390,demo-cc-003,2026-07-20,55.43,Dr. Smith Office,Dr. Smith Office,Healthcare,False,False,False
+demo-txn-0391,demo-cc-001,2026-07-21,19.99,Adobe,Adobe,Subscriptions,False,False,False
+demo-txn-0392,demo-cc-003,2026-07-21,125.22,Kroger,Kroger,Groceries,False,False,False
+demo-txn-0393,demo-chk-001,2026-07-21,37.16,BP Gas,BP Gas,Transport,False,False,False
+demo-txn-0394,demo-chk-001,2026-07-24,63.12,National Gas Co,National Gas Co,Electric,False,False,False
+demo-txn-0395,demo-cc-002,2026-07-24,12.8,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0396,demo-chk-001,2026-07-24,48.09,Shell Gas,Shell Gas,Transport,False,False,False
+demo-txn-0397,demo-cc-001,2026-07-25,118.45,Kroger,Kroger,Groceries,False,False,False
+demo-txn-0398,demo-cc-001,2026-07-26,126.93,Whole Foods,Whole Foods,Groceries,False,False,False
+demo-txn-0399,demo-cc-002,2026-07-27,31.47,Shell Gas,Shell Gas,Transport,False,False,False
+demo-txn-0400,demo-chk-001,2026-07-28,22.38,Best Buy,Best Buy,Shopping,False,False,False
+demo-txn-0401,demo-cc-003,2026-07-30,66.09,CVS Pharmacy,CVS Pharmacy,Healthcare,False,False,False
+demo-txn-0402,demo-cc-001,2026-07-31,52.77,Shell Gas,Shell Gas,Transport,False,False,False
+demo-txn-0403,demo-cc-002,2026-07-31,56.88,Amazon,Amazon,Shopping,False,False,False
+demo-txn-0404,demo-chk-001,2026-08-01,2600.0,Employer Payroll,Employer Payroll,Income,True,False,False
+demo-txn-0405,demo-chk-001,2026-08-01,1685.0,Example Mortgage,Example Mortgage,Loan Payment,False,False,False
+demo-txn-0406,demo-cc-001,2026-08-03,15.49,Netflix,Netflix,Subscriptions,False,False,False
+demo-txn-0407,demo-cc-002,2026-08-03,12.4,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0408,demo-cc-002,2026-08-03,12.82,Local Bistro,Local Bistro,Dining,False,False,False
+demo-txn-0409,demo-cc-002,2026-08-03,40.52,Uber,Uber,Transport,False,False,False
+demo-txn-0410,demo-cc-002,2026-08-03,25.46,CVS Pharmacy,CVS Pharmacy,Healthcare,False,False,False
+demo-txn-0411,demo-cc-001,2026-08-03,48.04,Barnes & Noble,Barnes & Noble,Entertainment,False,False,False
+demo-txn-0412,demo-cc-001,2026-08-04,42.65,Whole Foods,Whole Foods,Groceries,False,False,False
+demo-txn-0413,demo-chk-001,2026-08-04,77.32,Dr. Smith Office,Dr. Smith Office,Healthcare,False,False,False
+demo-txn-0414,demo-chk-001,2026-08-05,70.0,AT&T Internet,AT&T Internet,Internet,False,False,False
+demo-txn-0415,demo-chk-001,2026-08-05,41.53,BP Gas,BP Gas,Transport,False,False,False
+demo-txn-0416,demo-cc-001,2026-08-06,83.13,Trader Joe's,Trader Joe's,Groceries,False,False,False
+demo-txn-0417,demo-chk-001,2026-08-06,38.52,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0418,demo-chk-001,2026-08-07,24.82,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0419,demo-chk-001,2026-08-08,342.0,Demo Auto Loan,Demo Auto Loan,Loan Payment,False,False,False
+demo-txn-0420,demo-cc-001,2026-08-08,20.05,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0421,demo-cc-002,2026-08-09,72.71,Whole Foods,Whole Foods,Groceries,False,False,False
+demo-txn-0422,demo-chk-001,2026-08-10,64.14,City Water,City Water,Water,False,False,False
+demo-txn-0423,demo-chk-001,2026-08-10,105.67,Aldi,Aldi,Groceries,False,False,False
+demo-txn-0424,demo-cc-001,2026-08-10,32.74,Costco,Costco,Groceries,False,False,False
+demo-txn-0425,demo-cc-001,2026-08-10,8.06,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0426,demo-cc-001,2026-08-12,11.99,Spotify,Spotify,Subscriptions,False,False,False
+demo-txn-0427,demo-cc-002,2026-08-12,31.26,Barnes & Noble,Barnes & Noble,Entertainment,False,False,False
+demo-txn-0428,demo-chk-001,2026-08-13,37.26,Trader Joe's,Trader Joe's,Groceries,False,False,False
+demo-txn-0429,demo-chk-001,2026-08-13,9.16,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0430,demo-cc-002,2026-08-14,43.18,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0431,demo-chk-001,2026-08-15,2600.0,Employer Payroll,Employer Payroll,Income,True,False,False
+demo-txn-0432,demo-cc-002,2026-08-15,52.69,Whole Foods,Whole Foods,Groceries,False,False,False
+demo-txn-0433,demo-chk-001,2026-08-15,50.97,Local Bistro,Local Bistro,Dining,False,False,False
+demo-txn-0434,demo-cc-002,2026-08-15,16.39,Uber,Uber,Transport,False,False,False
+demo-txn-0435,demo-chk-001,2026-08-15,45.97,Steam,Steam,Entertainment,False,False,False
+demo-txn-0436,demo-chk-001,2026-08-16,168.0,State Farm Insurance,State Farm Insurance,Insurance,False,False,False
+demo-txn-0437,demo-cc-002,2026-08-16,61.61,Trader Joe's,Trader Joe's,Groceries,False,False,False
+demo-txn-0438,demo-chk-001,2026-08-18,103.37,ComEd Electric,ComEd Electric,Electric,False,False,False
+demo-txn-0439,demo-chk-001,2026-08-18,48.12,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0440,demo-cc-002,2026-08-19,11.01,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0441,demo-cc-001,2026-08-19,35.31,Uber,Uber,Transport,False,False,False
+demo-txn-0442,demo-cc-002,2026-08-20,73.38,Etsy,Etsy,Shopping,False,False,False
+demo-txn-0443,demo-cc-002,2026-08-20,34.71,Amazon,Amazon,Shopping,False,False,False
+demo-txn-0444,demo-cc-001,2026-08-21,19.99,Adobe,Adobe,Subscriptions,False,False,False
+demo-txn-0445,demo-chk-001,2026-08-21,122.06,Etsy,Etsy,Shopping,False,False,False
+demo-txn-0446,demo-chk-001,2026-08-22,37.71,Uber,Uber,Transport,False,False,False
+demo-txn-0447,demo-chk-001,2026-08-24,62.01,National Gas Co,National Gas Co,Electric,False,False,False
+demo-txn-0448,demo-cc-001,2026-08-24,23.99,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0449,demo-cc-001,2026-08-25,50.47,Ticketmaster,Ticketmaster,Entertainment,False,False,False
+demo-txn-0450,demo-chk-001,2026-08-28,27.28,Metro Transit,Metro Transit,Transport,False,False,False
+demo-txn-0451,demo-chk-001,2026-08-30,96.83,Best Buy,Best Buy,Shopping,False,False,False
+demo-txn-0452,demo-chk-001,2026-08-31,34.75,Metro Transit,Metro Transit,Transport,False,False,False
+demo-txn-0453,demo-chk-001,2026-08-31,127.09,Walmart,Walmart,Shopping,False,False,False
+demo-txn-0454,demo-chk-001,2026-09-01,2600.0,Employer Payroll,Employer Payroll,Income,True,False,False
+demo-txn-0455,demo-chk-001,2026-09-01,1685.0,Example Mortgage,Example Mortgage,Loan Payment,False,False,False
+demo-txn-0456,demo-cc-001,2026-09-01,49.31,Trader Joe's,Trader Joe's,Groceries,False,False,False
+demo-txn-0457,demo-cc-003,2026-09-02,116.13,Whole Foods,Whole Foods,Groceries,False,False,False
+demo-txn-0458,demo-cc-002,2026-09-02,41.49,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0459,demo-cc-001,2026-09-03,15.49,Netflix,Netflix,Subscriptions,False,False,False
+demo-txn-0460,demo-cc-003,2026-09-03,72.65,Aldi,Aldi,Groceries,False,False,False
+demo-txn-0461,demo-chk-001,2026-09-03,20.91,Local Bistro,Local Bistro,Dining,False,False,False
+demo-txn-0462,demo-chk-001,2026-09-05,70.0,AT&T Internet,AT&T Internet,Internet,False,False,False
+demo-txn-0463,demo-cc-001,2026-09-05,60.4,Kroger,Kroger,Groceries,False,False,False
+demo-txn-0464,demo-cc-002,2026-09-05,46.81,Trader Joe's,Trader Joe's,Groceries,False,False,False
+demo-txn-0465,demo-chk-001,2026-09-05,11.68,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0466,demo-cc-001,2026-09-05,52.53,Metro Transit,Metro Transit,Transport,False,False,False
+demo-txn-0467,demo-chk-001,2026-09-07,84.05,Etsy,Etsy,Shopping,False,False,False
+demo-txn-0468,demo-chk-001,2026-09-08,342.0,Demo Auto Loan,Demo Auto Loan,Loan Payment,False,False,False
+demo-txn-0469,demo-cc-002,2026-09-08,22.78,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0470,demo-cc-002,2026-09-08,25.43,AMC Theaters,AMC Theaters,Entertainment,False,False,False
+demo-txn-0471,demo-chk-001,2026-09-10,63.2,City Water,City Water,Water,False,False,False
+demo-txn-0472,demo-cc-002,2026-09-10,93.78,Aldi,Aldi,Groceries,False,False,False
+demo-txn-0473,demo-cc-001,2026-09-10,45.57,Etsy,Etsy,Shopping,False,False,False
+demo-txn-0474,demo-chk-001,2026-09-11,78.68,Trader Joe's,Trader Joe's,Groceries,False,False,False
+demo-txn-0475,demo-cc-001,2026-09-12,11.99,Spotify,Spotify,Subscriptions,False,False,False
+demo-txn-0476,demo-cc-001,2026-09-12,27.38,Shell Gas,Shell Gas,Transport,False,False,False
+demo-txn-0477,demo-cc-002,2026-09-13,23.9,Shell Gas,Shell Gas,Transport,False,False,False
+demo-txn-0478,demo-chk-001,2026-09-13,16.66,Barnes & Noble,Barnes & Noble,Entertainment,False,False,False
+demo-txn-0479,demo-chk-001,2026-09-15,2600.0,Employer Payroll,Employer Payroll,Income,True,False,False
+demo-txn-0480,demo-cc-002,2026-09-15,45.37,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0481,demo-cc-002,2026-09-15,21.37,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0482,demo-cc-001,2026-09-15,119.75,Walmart,Walmart,Shopping,False,False,False
+demo-txn-0483,demo-chk-001,2026-09-16,168.0,State Farm Insurance,State Farm Insurance,Insurance,False,False,False
+demo-txn-0484,demo-chk-001,2026-09-17,112.17,Whole Foods,Whole Foods,Groceries,False,False,False
+demo-txn-0485,demo-cc-002,2026-09-17,56.28,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0486,demo-cc-002,2026-09-17,112.25,Target,Target,Shopping,False,False,False
+demo-txn-0487,demo-chk-001,2026-09-17,18.13,AMC Theaters,AMC Theaters,Entertainment,False,False,False
+demo-txn-0488,demo-chk-001,2026-09-18,102.77,ComEd Electric,ComEd Electric,Electric,False,False,False
+demo-txn-0489,demo-cc-001,2026-09-20,25.82,Best Buy,Best Buy,Shopping,False,False,False
+demo-txn-0490,demo-cc-002,2026-09-20,94.36,Etsy,Etsy,Shopping,False,False,False
+demo-txn-0491,demo-cc-001,2026-09-21,19.99,Adobe,Adobe,Subscriptions,False,False,False
+demo-txn-0492,demo-cc-002,2026-09-21,25.93,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0493,demo-cc-002,2026-09-22,89.12,Kroger,Kroger,Groceries,False,False,False
+demo-txn-0494,demo-chk-001,2026-09-23,50.41,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0495,demo-chk-001,2026-09-23,45.87,Metro Transit,Metro Transit,Transport,False,False,False
+demo-txn-0496,demo-cc-001,2026-09-23,45.48,Dr. Smith Office,Dr. Smith Office,Healthcare,False,False,False
+demo-txn-0497,demo-chk-001,2026-09-24,86.46,National Gas Co,National Gas Co,Electric,False,False,False
+demo-txn-0498,demo-cc-002,2026-09-25,53.04,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0499,demo-cc-002,2026-09-26,51.52,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0500,demo-cc-001,2026-09-27,99.47,Whole Foods,Whole Foods,Groceries,False,False,False
+demo-txn-0501,demo-cc-003,2026-09-27,28.08,BP Gas,BP Gas,Transport,False,False,False
+demo-txn-0502,demo-chk-001,2026-09-29,25.76,Local Bistro,Local Bistro,Dining,False,False,False
+demo-txn-0503,demo-cc-001,2026-09-29,15.12,Shell Gas,Shell Gas,Transport,False,False,False
+demo-txn-0504,demo-chk-001,2026-10-01,2600.0,Employer Payroll,Employer Payroll,Income,True,False,False
+demo-txn-0505,demo-chk-001,2026-10-01,1685.0,Example Mortgage,Example Mortgage,Loan Payment,False,False,False
+demo-txn-0506,demo-chk-001,2026-10-01,77.88,Walmart,Walmart,Shopping,False,False,False
+demo-txn-0507,demo-cc-001,2026-10-02,36.21,Trader Joe's,Trader Joe's,Groceries,False,False,False
+demo-txn-0508,demo-chk-001,2026-10-02,50.35,Aldi,Aldi,Groceries,False,False,False
+demo-txn-0509,demo-cc-001,2026-10-03,15.49,Netflix,Netflix,Subscriptions,False,False,False
+demo-txn-0510,demo-cc-003,2026-10-03,27.72,Local Bistro,Local Bistro,Dining,False,False,False
+demo-txn-0511,demo-chk-001,2026-10-04,29.28,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0512,demo-chk-001,2026-10-05,70.0,AT&T Internet,AT&T Internet,Internet,False,False,False
+demo-txn-0513,demo-cc-001,2026-10-05,46.7,Uber,Uber,Transport,False,False,False
+demo-txn-0514,demo-chk-001,2026-10-05,72.05,Walmart,Walmart,Shopping,False,False,False
+demo-txn-0515,demo-cc-002,2026-10-06,32.37,Local Bistro,Local Bistro,Dining,False,False,False
+demo-txn-0516,demo-chk-001,2026-10-08,342.0,Demo Auto Loan,Demo Auto Loan,Loan Payment,False,False,False
+demo-txn-0517,demo-chk-001,2026-10-09,44.08,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0518,demo-chk-001,2026-10-10,55.84,City Water,City Water,Water,False,False,False
+demo-txn-0519,demo-cc-001,2026-10-10,11.08,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0520,demo-cc-002,2026-10-10,43.6,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0521,demo-cc-003,2026-10-11,46.95,Amazon,Amazon,Shopping,False,False,False
+demo-txn-0522,demo-cc-001,2026-10-12,11.99,Spotify,Spotify,Subscriptions,False,False,False
+demo-txn-0523,demo-cc-002,2026-10-12,110.1,Trader Joe's,Trader Joe's,Groceries,False,False,False
+demo-txn-0524,demo-cc-002,2026-10-12,37.82,BP Gas,BP Gas,Transport,False,False,False
+demo-txn-0525,demo-cc-003,2026-10-12,47.55,Ticketmaster,Ticketmaster,Entertainment,False,False,False
+demo-txn-0526,demo-chk-001,2026-10-13,84.13,Aldi,Aldi,Groceries,False,False,False
+demo-txn-0527,demo-cc-002,2026-10-14,48.94,Local Bistro,Local Bistro,Dining,False,False,False
+demo-txn-0528,demo-chk-001,2026-10-15,2600.0,Employer Payroll,Employer Payroll,Income,True,False,False
+demo-txn-0529,demo-chk-001,2026-10-16,168.0,State Farm Insurance,State Farm Insurance,Insurance,False,False,False
+demo-txn-0530,demo-chk-001,2026-10-18,129.53,ComEd Electric,ComEd Electric,Electric,False,False,False
+demo-txn-0531,demo-chk-001,2026-10-20,21.0,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0532,demo-cc-001,2026-10-21,19.99,Adobe,Adobe,Subscriptions,False,False,False
+demo-txn-0533,demo-cc-001,2026-10-21,44.95,Costco,Costco,Groceries,False,False,False
+demo-txn-0534,demo-cc-002,2026-10-22,29.58,Metro Transit,Metro Transit,Transport,False,False,False
+demo-txn-0535,demo-cc-002,2026-10-23,29.8,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0536,demo-cc-002,2026-10-23,139.55,Best Buy,Best Buy,Shopping,False,False,False
+demo-txn-0537,demo-chk-001,2026-10-23,76.91,Amazon,Amazon,Shopping,False,False,False
+demo-txn-0538,demo-chk-001,2026-10-24,69.54,National Gas Co,National Gas Co,Electric,False,False,False
+demo-txn-0539,demo-cc-002,2026-10-24,55.78,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0540,demo-cc-001,2026-10-25,19.78,Uber,Uber,Transport,False,False,False
+demo-txn-0541,demo-chk-001,2026-10-26,15.16,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0542,demo-cc-003,2026-10-26,77.95,Walgreens,Walgreens,Healthcare,False,False,False
+demo-txn-0543,demo-cc-001,2026-10-26,27.68,Steam,Steam,Entertainment,False,False,False
+demo-txn-0544,demo-cc-001,2026-10-26,62.21,AMC Theaters,AMC Theaters,Entertainment,False,False,False
+demo-txn-0545,demo-chk-001,2026-10-27,76.6,Costco,Costco,Groceries,False,False,False
+demo-txn-0546,demo-chk-001,2026-10-28,115.12,Aldi,Aldi,Groceries,False,False,False
+demo-txn-0547,demo-cc-002,2026-10-28,46.82,Shell Gas,Shell Gas,Transport,False,False,False
+demo-txn-0548,demo-cc-001,2026-10-29,121.6,Whole Foods,Whole Foods,Groceries,False,False,False
+demo-txn-0549,demo-cc-001,2026-10-29,23.61,Steam,Steam,Entertainment,False,False,False
+demo-txn-0550,demo-cc-002,2026-10-30,48.46,Best Buy,Best Buy,Shopping,False,False,False
+demo-txn-0551,demo-chk-001,2026-11-01,2600.0,Employer Payroll,Employer Payroll,Income,True,False,False
+demo-txn-0552,demo-chk-001,2026-11-01,1685.0,Example Mortgage,Example Mortgage,Loan Payment,False,False,False
+demo-txn-0553,demo-cc-002,2026-11-02,56.48,CVS Pharmacy,CVS Pharmacy,Healthcare,False,False,False
+demo-txn-0554,demo-cc-001,2026-11-03,15.49,Netflix,Netflix,Subscriptions,False,False,False
+demo-txn-0555,demo-cc-001,2026-11-03,39.71,Local Bistro,Local Bistro,Dining,False,False,False
+demo-txn-0556,demo-cc-003,2026-11-03,15.06,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0557,demo-chk-001,2026-11-05,70.0,AT&T Internet,AT&T Internet,Internet,False,False,False
+demo-txn-0558,demo-chk-001,2026-11-05,38.03,Ticketmaster,Ticketmaster,Entertainment,False,False,False
+demo-txn-0559,demo-chk-001,2026-11-07,34.93,Metro Transit,Metro Transit,Transport,False,False,False
+demo-txn-0560,demo-chk-001,2026-11-08,342.0,Demo Auto Loan,Demo Auto Loan,Loan Payment,False,False,False
+demo-txn-0561,demo-cc-001,2026-11-08,16.13,Metro Transit,Metro Transit,Transport,False,False,False
+demo-txn-0562,demo-cc-003,2026-11-09,46.11,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0563,demo-chk-001,2026-11-10,52.85,City Water,City Water,Water,False,False,False
+demo-txn-0564,demo-cc-003,2026-11-10,22.41,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0565,demo-cc-003,2026-11-11,75.2,Whole Foods,Whole Foods,Groceries,False,False,False
+demo-txn-0566,demo-chk-001,2026-11-11,35.74,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0567,demo-chk-001,2026-11-11,23.29,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0568,demo-cc-001,2026-11-11,19.15,Metro Transit,Metro Transit,Transport,False,False,False
+demo-txn-0569,demo-cc-001,2026-11-12,11.99,Spotify,Spotify,Subscriptions,False,False,False
+demo-txn-0570,demo-cc-001,2026-11-12,111.59,Whole Foods,Whole Foods,Groceries,False,False,False
+demo-txn-0571,demo-cc-001,2026-11-12,50.89,Etsy,Etsy,Shopping,False,False,False
+demo-txn-0572,demo-cc-002,2026-11-12,17.74,Dr. Smith Office,Dr. Smith Office,Healthcare,False,False,False
+demo-txn-0573,demo-cc-001,2026-11-13,25.9,Local Bistro,Local Bistro,Dining,False,False,False
+demo-txn-0574,demo-cc-002,2026-11-14,115.35,Kroger,Kroger,Groceries,False,False,False
+demo-txn-0575,demo-chk-001,2026-11-15,2600.0,Employer Payroll,Employer Payroll,Income,True,False,False
+demo-txn-0576,demo-chk-001,2026-11-16,168.0,State Farm Insurance,State Farm Insurance,Insurance,False,False,False
+demo-txn-0577,demo-cc-002,2026-11-16,24.35,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0578,demo-cc-001,2026-11-17,47.81,Aldi,Aldi,Groceries,False,False,False
+demo-txn-0579,demo-cc-002,2026-11-17,45.85,Etsy,Etsy,Shopping,False,False,False
+demo-txn-0580,demo-chk-001,2026-11-18,113.67,ComEd Electric,ComEd Electric,Electric,False,False,False
+demo-txn-0581,demo-cc-001,2026-11-18,39.69,Local Bistro,Local Bistro,Dining,False,False,False
+demo-txn-0582,demo-cc-001,2026-11-18,29.33,Target,Target,Shopping,False,False,False
+demo-txn-0583,demo-chk-001,2026-11-18,60.05,Steam,Steam,Entertainment,False,False,False
+demo-txn-0584,demo-cc-001,2026-11-19,40.6,Local Bistro,Local Bistro,Dining,False,False,False
+demo-txn-0585,demo-cc-003,2026-11-20,32.4,Local Bistro,Local Bistro,Dining,False,False,False
+demo-txn-0586,demo-cc-001,2026-11-21,19.99,Adobe,Adobe,Subscriptions,False,False,False
+demo-txn-0587,demo-cc-002,2026-11-21,105.71,Trader Joe's,Trader Joe's,Groceries,False,False,False
+demo-txn-0588,demo-chk-001,2026-11-21,58.35,Aldi,Aldi,Groceries,False,False,False
+demo-txn-0589,demo-chk-001,2026-11-24,73.43,National Gas Co,National Gas Co,Electric,False,False,False
+demo-txn-0590,demo-cc-002,2026-11-25,87.19,Trader Joe's,Trader Joe's,Groceries,False,False,False
+demo-txn-0591,demo-cc-002,2026-11-25,64.34,AMC Theaters,AMC Theaters,Entertainment,False,False,False
+demo-txn-0592,demo-chk-001,2026-11-26,27.71,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0593,demo-cc-001,2026-11-27,38.26,Uber,Uber,Transport,False,False,False
+demo-txn-0594,demo-cc-002,2026-11-28,24.43,BP Gas,BP Gas,Transport,False,False,False
+demo-txn-0595,demo-cc-001,2026-11-29,39.57,Trader Joe's,Trader Joe's,Groceries,False,False,False
+demo-txn-0596,demo-cc-001,2026-11-29,18.87,Walmart,Walmart,Shopping,False,False,False
+demo-txn-0597,demo-chk-001,2026-11-29,99.39,Best Buy,Best Buy,Shopping,False,False,False
+demo-txn-0598,demo-cc-001,2026-11-29,61.36,Walmart,Walmart,Shopping,False,False,False
+demo-txn-0599,demo-cc-003,2026-11-30,65.22,Whole Foods,Whole Foods,Groceries,False,False,False
+demo-txn-0600,demo-chk-001,2026-12-01,2600.0,Employer Payroll,Employer Payroll,Income,True,False,False
+demo-txn-0601,demo-chk-001,2026-12-01,1685.0,Example Mortgage,Example Mortgage,Loan Payment,False,False,False
+demo-txn-0602,demo-cc-001,2026-12-03,15.49,Netflix,Netflix,Subscriptions,False,False,False
+demo-txn-0603,demo-cc-003,2026-12-04,33.05,Etsy,Etsy,Shopping,False,False,False
+demo-txn-0604,demo-chk-001,2026-12-05,70.0,AT&T Internet,AT&T Internet,Internet,False,False,False
+demo-txn-0605,demo-chk-001,2026-12-05,55.25,Whole Foods,Whole Foods,Groceries,False,False,False
+demo-txn-0606,demo-cc-001,2026-12-05,45.12,BP Gas,BP Gas,Transport,False,False,False
+demo-txn-0607,demo-cc-002,2026-12-06,101.23,Costco,Costco,Groceries,False,False,False
+demo-txn-0608,demo-cc-001,2026-12-07,36.62,Uber,Uber,Transport,False,False,False
+demo-txn-0609,demo-chk-001,2026-12-08,342.0,Demo Auto Loan,Demo Auto Loan,Loan Payment,False,False,False
+demo-txn-0610,demo-cc-001,2026-12-08,52.02,BP Gas,BP Gas,Transport,False,False,False
+demo-txn-0611,demo-cc-001,2026-12-08,67.25,Walmart,Walmart,Shopping,False,False,False
+demo-txn-0612,demo-chk-001,2026-12-10,60.97,City Water,City Water,Water,False,False,False
+demo-txn-0613,demo-cc-001,2026-12-10,41.51,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0614,demo-cc-001,2026-12-10,54.12,Shell Gas,Shell Gas,Transport,False,False,False
+demo-txn-0615,demo-cc-001,2026-12-11,127.1,Aldi,Aldi,Groceries,False,False,False
+demo-txn-0616,demo-cc-002,2026-12-11,35.58,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0617,demo-cc-001,2026-12-11,23.34,Amazon,Amazon,Shopping,False,False,False
+demo-txn-0618,demo-cc-001,2026-12-12,11.99,Spotify,Spotify,Subscriptions,False,False,False
+demo-txn-0619,demo-cc-001,2026-12-12,42.52,Costco,Costco,Groceries,False,False,False
+demo-txn-0620,demo-chk-001,2026-12-12,41.55,Metro Transit,Metro Transit,Transport,False,False,False
+demo-txn-0621,demo-cc-001,2026-12-14,42.22,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0622,demo-chk-001,2026-12-15,2600.0,Employer Payroll,Employer Payroll,Income,True,False,False
+demo-txn-0623,demo-chk-001,2026-12-15,24.46,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0624,demo-chk-001,2026-12-16,168.0,State Farm Insurance,State Farm Insurance,Insurance,False,False,False
+demo-txn-0625,demo-cc-003,2026-12-16,60.78,Kroger,Kroger,Groceries,False,False,False
+demo-txn-0626,demo-cc-003,2026-12-16,109.73,Best Buy,Best Buy,Shopping,False,False,False
+demo-txn-0627,demo-chk-001,2026-12-17,53.95,Chipotle,Chipotle,Dining,False,False,False
+demo-txn-0628,demo-chk-001,2026-12-18,103.09,ComEd Electric,ComEd Electric,Electric,False,False,False
+demo-txn-0629,demo-cc-001,2026-12-18,55.02,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0630,demo-cc-001,2026-12-19,111.52,Whole Foods,Whole Foods,Groceries,False,False,False
+demo-txn-0631,demo-cc-001,2026-12-19,118.28,Kroger,Kroger,Groceries,False,False,False
+demo-txn-0632,demo-cc-001,2026-12-19,36.93,Costco,Costco,Groceries,False,False,False
+demo-txn-0633,demo-cc-002,2026-12-20,124.84,Whole Foods,Whole Foods,Groceries,False,False,False
+demo-txn-0634,demo-cc-002,2026-12-20,55.82,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0635,demo-cc-001,2026-12-21,19.99,Adobe,Adobe,Subscriptions,False,False,False
+demo-txn-0636,demo-cc-002,2026-12-21,82.36,Amazon,Amazon,Shopping,False,False,False
+demo-txn-0637,demo-cc-002,2026-12-22,26.22,Starbucks,Starbucks,Dining,False,False,False
+demo-txn-0638,demo-chk-001,2026-12-22,43.77,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0639,demo-cc-001,2026-12-23,17.57,Panera Bread,Panera Bread,Dining,False,False,False
+demo-txn-0640,demo-chk-001,2026-12-24,64.4,National Gas Co,National Gas Co,Electric,False,False,False
+demo-txn-0641,demo-cc-001,2026-12-25,17.57,McDonald's,McDonald's,Dining,False,False,False
+demo-txn-0642,demo-cc-001,2026-12-27,46.47,BP Gas,BP Gas,Transport,False,False,False
+demo-txn-0643,demo-cc-002,2026-12-27,50.64,Dr. Smith Office,Dr. Smith Office,Healthcare,False,False,False

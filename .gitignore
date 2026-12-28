@@ -1,0 +1,54 @@
+# ── Environment & secrets ─────────────────────────────────────────────────────
+.env
+*.env.*
+!.env.example
+
+# ── Database files ────────────────────────────────────────────────────────────
+data/
+*.duckdb
+*.duckdb.wal
+*.bak
+
+# ── ML model ─────────────────────────────────────────────────────────────────
+*.pkl
+
+# ── TLS certificates (generated locally, never commit) ───────────────────────
+*.crt
+*.key
+*.pem
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Test & type-checking caches ───────────────────────────────────────────────
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+
+# ── Crash & log files ─────────────────────────────────────────────────────────
+*.log
+crash.log

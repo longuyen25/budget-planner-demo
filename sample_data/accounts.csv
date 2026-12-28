@@ -1,0 +1,6 @@
+plaid_account_id,name,type,subtype,current_balance,interest_rate,min_payment
+demo-chk-001,Demo Checking,depository,checking,4200.0,,
+demo-sav-001,Demo Savings,depository,savings,12500.0,,
+demo-cc-001,Demo Visa,credit,credit card,-1340.0,0.2399,35.0
+demo-cc-002,Demo Mastercard,credit,credit card,-3820.0,0.1999,85.0
+demo-cc-003,Demo Store Card,credit,credit card,-640.0,0.2699,25.0
